@@ -6,11 +6,11 @@ against the ticket.  Any work delivered will be built to make it more effecient 
 
 ```
  ┌──────────────┐   ┌──────────────────────┐   ┌──────────────┐   ┌────────────────────┐
- │ 1. Plan the  │──▶│ 2. Plan acceptance   │──▶│ 3. Build with│──▶│ 4. Build           │
- │    work      │   │    tests (risk-based)│   │  isolated TDD│   │    acceptance test │
- └──────┬───────┘   └──────────┬───────────┘   └────────────┬─┘   └────────────────┬───┘
-        │ engineer agrees      │ engineer approves          │                      │ engineer approves
-        ▼ breakdown            ▼ test plan                  ▼                      ▼
+ │ 1. Plan the  │──▶│ 2. Plan acceptance   │──▶│ 3. Build with│──▶│ 4. Review          │
+ │    work      │   │    tests (risk-based)│   │    TDD and AT│   │    Coverage        │
+ └──────┬───────┘   └──────────┬───────────┘   └──────────────┘   └────────────────────┘
+        │ engineer agrees      │ engineer approves                                
+        ▼ breakdown            ▼ test plan                                        
                                                             
 ```
 

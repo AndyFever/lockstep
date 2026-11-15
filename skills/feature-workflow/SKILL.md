@@ -5,7 +5,7 @@ description: Use when starting work on a ticket, feature, user story, or bug fix
 
 # Feature Workflow
 
-Planning delivery into the begininning of the development is key for effective development. This
+Planning delivery into the beginning of the development is key for effective development. This
 set of skills enables the enineer to use agents to plan and execute the feature workflow in collaboration with each
 other with the agreed goals in mind.
 
@@ -27,7 +27,7 @@ not before; follow its instructions in full.
 
 ## How to run it
 
-1. **Find the ticket.** Get the ticket number and title, description and acceptance
+1. **Find the ticket.** Get the ticket number and title, description, and acceptance
    criteria. If the engineer gave only a summary, ask for the acceptance criteria
    or agree them in phase 1. Use a short slug if there is no ticket ID.
 2. **Check for an understanding of the data.** Analyse the ticket and any type files for the data model. 
