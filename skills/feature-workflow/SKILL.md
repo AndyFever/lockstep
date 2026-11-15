@@ -5,7 +5,7 @@ description: Use when starting work on a ticket, feature, user story, or bug fix
 
 # Feature Workflow
 
-Planning delivery into the beginning of the development is key for effective development. This
+Planning delivery into the beginning of the development is key for effective delivery. This
 set of skills enables the enineer to use agents to plan and execute the feature workflow in collaboration with each
 other with the agreed goals in mind.
 

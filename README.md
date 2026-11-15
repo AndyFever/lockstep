@@ -1,6 +1,6 @@
 # test-first-workflow
 
-A set of Code skills aimed for optamising deliverery for a ticket with quality outcomes. Testing is never
+A set of Code skills aimed for optamising delivery for a ticket with quality outcomes. Testing is never
 an isolated step: it starts in planning and finishes with a coverage check
 against the ticket.  Any work delivered will be built to make it more effecient to refactor or extend.
 
