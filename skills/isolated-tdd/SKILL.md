@@ -1,6 +1,6 @@
 ---
 name: isolated-tdd
-description: Use when writing or changing production code - new behaviour, bug fixes, refactoring. Red-green-refactor on small units tested in isolation, with collaborators mocked behind explicit contracts and deliberate, realistic test data. Inside feature-workflow, use it in the build phase after planning is approved.
+description: Use when writing or changing production code - new behaviour, bug fixes, refactoring. Red-green-refactor on small units tested in isolation, with collaborators mocked behind explicit contracts and deliberate, realistic test data. Inside feature-workflow it is the inner loop, driven by acceptance-tdd.
 ---
 
 # Isolated-Unit TDD
@@ -13,6 +13,14 @@ pointed at one place and makes the data flowing between components explicit.
 If you are inside `feature-workflow`, read `plan.md` (components, contracts)
 and `test-plan.md` (acceptance tests, risk) first. They tell you what to build,
 what to mock, and where the risky data is.
+
+## When to stop
+
+- **Called from `acceptance-tdd`:** you have a target acceptance test. Build
+  only what it needs, and stop when it passes. Don't edit it; if it looks
+  wrong, stop and tell the engineer.
+- **Used on its own:** stop when the behaviour the engineer asked for is
+  covered and the full suite passes.
 
 ## The cycle
 

@@ -1,8 +1,8 @@
 # test-first-workflow
 
-A set of Code skills aimed for optamising delivery for a ticket with quality outcomes. Testing is never
+A set of Claude Code skills for delivering a ticket with quality outcomes. Testing is never
 an isolated step: it starts in planning and finishes with a coverage check
-against the ticket.  Any work delivered will be built to make it more effecient to refactor or extend.
+against the ticket.  Any work delivered will be built to make it more efficient to refactor or extend.
 
 ```
  ┌──────────────┐   ┌──────────────────────┐   ┌──────────────┐   ┌────────────────────┐
@@ -19,9 +19,10 @@ against the ticket.  Any work delivered will be built to make it more effecient 
 | Skill | What it does | Output |
 |---|---|---|
 | `feature-workflow` | Runs the phases in order, with engineer checkpoints between them. Start here. | — |
-| `work-planning` | Checks the scope of the ticket incluiding ACs and data requirements. Analyses any existing implemntation and forms a build plan | `plan.md` |
+| `work-planning` | Checks the scope of the ticket including ACs and data requirements. Analyses any existing implementation and forms a build plan | `plan.md` |
 | `acceptance-test-planning` | Decides whether acceptance tests are needed, ranks risk, and places each test at the lowest level that can prove it (integration or e2e). | `test-plan.md` |
-| `isolated-tdd` | Red-green-refactor on small, isolated units. Collaborators are mocked behind explicit contracts, with deliberate test data. | Code + tests |
+| `acceptance-tdd` | The build's outer loop: writes one acceptance test at a time, watches it fail, gets it confirmed and locked, then drives `isolated-tdd` until it passes. | Acceptance tests + statuses in `test-plan.md` |
+| `isolated-tdd` | The build's inner loop: red-green-refactor on small, isolated units. Collaborators are mocked behind explicit contracts, with deliberate test data. | Code + tests |
 | `coverage-review` | Maps every acceptance criterion and mocked contract to a real test. Excludes non-functional testing. | `coverage-review.md` |
 
 Each phase writes its output to `docs/work/<ticket-id>/` in the project, so the

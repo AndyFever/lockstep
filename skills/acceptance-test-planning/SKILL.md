@@ -85,9 +85,12 @@ Acceptance tests needed: yes | no — <reason>
 |---|---|---|---|---|---|
 
 ## Acceptance tests
-| ID | AC | Level | Test name (behaviour) | Data | Component(s) |
-|---|---|---|---|---|---|
-| AT1 | AC1 | integration | saves card and returns token for valid card | valid Visa test card, new customer | CardService |
+| ID | AC | Level | Test name (behaviour) | Data | Component(s) | Status |
+|---|---|---|---|---|---|---|
+| AT1 | AC1 | integration | saves card and returns token for valid card | valid Visa test card, new customer | CardService | planned |
+
+Status is `planned` here. `acceptance-tdd` moves it to `locked` (written,
+failing, confirmed) and then `green`.
 
 ## Contract coverage
 | Contract (from plan.md) | Confirmed by |
