@@ -1,16 +1,17 @@
 # test-first-workflow
 
-A set of Claude Code skills for delivering a ticket test-first. Testing is never
+A set of Code skills aimed for optamising deliverery for a ticket with quality outcomes. Testing is never
 an isolated step: it starts in planning and finishes with a coverage check
-against the ticket.
+against the ticket.  Any work delivered will be built to make it more effecient to refactor or extend.
 
 ```
- ┌──────────────┐   ┌──────────────────────┐   ┌──────────────┐   ┌─────────────────┐
- │ 1. Plan the  │──▶│ 2. Plan acceptance   │──▶│ 3. Build with│──▶│ 4. Review       │
- │    work      │   │    tests (risk-based)│   │  isolated TDD│   │    coverage     │
- └──────┬───────┘   └──────────┬───────────┘   └──────────────┘   └─────────────────┘
-        │ engineer agrees      │ engineer approves
-        ▼ breakdown            ▼ test plan
+ ┌──────────────┐   ┌──────────────────────┐   ┌──────────────┐   ┌────────────────────┐
+ │ 1. Plan the  │──▶│ 2. Plan acceptance   │──▶│ 3. Build with│──▶│ 4. Build           │
+ │    work      │   │    tests (risk-based)│   │  isolated TDD│   │    acceptance test │
+ └──────┬───────┘   └──────────┬───────────┘   └────────────┬─┘   └────────────────┬───┘
+        │ engineer agrees      │ engineer approves          │                      │ engineer approves
+        ▼ breakdown            ▼ test plan                  ▼                      ▼
+                                                            
 ```
 
 ## Skills
@@ -18,7 +19,7 @@ against the ticket.
 | Skill | What it does | Output |
 |---|---|---|
 | `feature-workflow` | Runs the phases in order, with engineer checkpoints between them. Start here. | — |
-| `work-planning` | Checks TDD applies, analyses the ticket, and agrees a component breakdown with you. | `plan.md` |
+| `work-planning` | Checks the scope of the ticket incluiding ACs and data requirements. Analyses any existing implemntation and forms a build plan | `plan.md` |
 | `acceptance-test-planning` | Decides whether acceptance tests are needed, ranks risk, and places each test at the lowest level that can prove it (integration or e2e). | `test-plan.md` |
 | `isolated-tdd` | Red-green-refactor on small, isolated units. Collaborators are mocked behind explicit contracts, with deliberate test data. | Code + tests |
 | `coverage-review` | Maps every acceptance criterion and mocked contract to a real test. Excludes non-functional testing. | `coverage-review.md` |
