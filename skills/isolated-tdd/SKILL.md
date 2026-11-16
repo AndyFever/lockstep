@@ -22,6 +22,16 @@ what to mock, and where the risky data is.
 - **Used on its own:** stop when the behaviour the engineer asked for is
   covered and the full suite passes.
 
+## Before you start
+
+- **Learn the house style.** Find existing unit tests near the code you are
+  changing. Follow their framework, naming and layout, and reuse their data
+  builders and mock helpers. If you add a new helper, say so.
+- **Check the tests can run.** Run one existing unit test. If it can't run
+  locally, use the `local-test-runner` skill if it is available; otherwise
+  stop and tell the engineer what is missing. Never create or edit `.env`
+  files yourself.
+
 ## The cycle
 
 ### 1. Red: write one failing test
