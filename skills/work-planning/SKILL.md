@@ -32,7 +32,9 @@ Read the ticket and any linked material. Look at the code it touches. Extract:
 - **Data:** the main data the change creates, reads or changes, and its shape.
 - **Questions:** anything ambiguous. Do not guess an answer to a question that
   changes behaviour; ask.
-- **Edge Cases:** anything that might be outside the scope of the ticket or anything that might have been missed
+- **Edge cases:** anything the ticket may have missed. For each one, propose
+  whether it is an implied criterion (add as `AC-iN`), out of scope (list it
+  under "Out of scope"), or a question for the engineer.
 
 ## 3. Propose components
 
