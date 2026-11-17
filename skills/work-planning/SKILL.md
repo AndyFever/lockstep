@@ -32,13 +32,14 @@ Read the ticket and any linked material. Look at the code it touches. Extract:
 - **Data:** the main data the change creates, reads or changes, and its shape.
 - **Questions:** anything ambiguous. Do not guess an answer to a question that
   changes behaviour; ask.
+- **Edge Cases:** anything that might be outside the scope of the ticket or anything that might have been missed
 
 ## 3. Propose components
 
 Break the work into components that are each:
 
 - **Small:** one responsibility, buildable in a short TDD session.
-- **Isolated:** its collaborators can be named, and mocked in unit tests.
+- **Isolated:** its collaborators can be named and mocked in unit tests.
 - **Contract-clear:** you can say what it receives, returns and fails with.
 
 For each component, list its collaborators and the contract with each one
