@@ -44,10 +44,12 @@ minimal `test-plan.md`. For a full risk-ranked plan, use
 
 ### b. Learn the house style
 
-Find existing tests at the same level in this repo and note, briefly: the
-framework, folder layout, file and test naming, how test data is built
-(builders, factories, fixtures), and the helpers and drivers already
-available. Follow that style and reuse those helpers. If you need something
+Use the `House style` section of `plan.md` if it exists. If it doesn't, or
+doesn't cover this test level, ask the `codebase-scout` subagent how tests at
+this level are written here: the framework, folder layout, file and test
+naming, how test data is built (builders, factories, fixtures), and the
+helpers and drivers already available. Follow that style and reuse those
+helpers. If you need something
 new, say so when you show the test.
 
 ### c. Check the tests can run

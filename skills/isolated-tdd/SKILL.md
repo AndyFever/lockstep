@@ -24,9 +24,10 @@ what to mock, and where the risky data is.
 
 ## Before you start
 
-- **Learn the house style.** Find existing unit tests near the code you are
-  changing. Follow their framework, naming and layout, and reuse their data
-  builders and mock helpers. If you add a new helper, say so.
+- **Learn the house style.** Use the `House style` section of `plan.md` if
+  it exists. Otherwise ask the `codebase-scout` subagent how unit tests near
+  the code you are changing are written. Follow their framework, naming and
+  layout, and reuse their data builders and mock helpers. If you add a new helper, say so.
 - **Check the tests can run.** Run one existing unit test. If it can't run
   locally, use the `local-test-runner` skill if it is available; otherwise
   stop and tell the engineer what is missing. Never create or edit `.env`

@@ -22,7 +22,10 @@ in `plan.md` and stop the test-first workflow for that part only.
 
 ## 2. Analyse the ticket
 
-Read the ticket and any linked material. Look at the code it touches. Extract:
+Read the ticket and any linked material. To understand the code it touches,
+use the `codebase-scout` subagent rather than reading the files yourself: give
+it the ticket and ask for the relevant code, data shapes and house test style.
+This keeps the main session small. Then extract:
 
 - **Features:** what the user or system can do after this change.
 - **Acceptance criteria:** as written. Number them `AC1`, `AC2`, ...
@@ -51,6 +54,9 @@ unit tests and the targets for integration tests.
 Suggest a build order: usually the component nearest the acceptance criteria's
 entry point first, mocking what it depends on, then work inward.
 
+Save the scout's house-style findings in the `House style` section of
+`plan.md`, so later phases reuse them instead of searching again.
+
 ## 4. Work it through with the engineer
 
 Present the analysis and the proposed breakdown, then ask:
@@ -76,6 +82,9 @@ TDD: yes | exceptions: <what and why>
 
 ## Data
 <entities/payloads touched, key fields and constraints>
+
+## House style
+<from codebase-scout: test levels, frameworks, naming, data builders, helpers to reuse>
 
 ## Components (build order)
 ### 1. <ComponentName> — <one-line responsibility>

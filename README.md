@@ -29,6 +29,18 @@ Each phase writes its output to `docs/work/<ticket-id>/` in the project, so the
 next phase (and you) can read it. Every skill also works on its own, e.g. run
 `coverage-review` on an existing branch.
 
+## Subagents
+
+Two subagents keep the main session small and the review honest:
+
+| Agent | What it does | Used by |
+|---|---|---|
+| `codebase-scout` | Read-only. Surveys the code and existing tests a ticket touches and returns a short summary: relevant code, data shapes, house test style, reusable helpers. | `work-planning`, `acceptance-tdd`, `isolated-tdd` |
+| `coverage-reviewer` | Runs `coverage-review` in a fresh context that never saw the build, so the code isn't marked by the agent that wrote it. | `feature-workflow` phase 4 |
+
+Each phase also saves its output to `docs/work/<ticket-id>/`, so you can start
+a fresh session (`/clear`) between phases without losing anything.
+
 ## Testing approach
 
 Unit tests follow the **mockist (London-school)** style: a unit is a small part
