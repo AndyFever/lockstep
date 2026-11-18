@@ -1,14 +1,14 @@
 {
-  "name": "test-first-workflow",
-  "description": "Test-first delivery skills: planning, risk-based acceptance tests, isolated-unit TDD and coverage review.",
+  "name": "lockstep",
+  "description": "Lockstep: test-first delivery skills for coding agents - planning, risk-based acceptance tests, isolated-unit TDD and independent coverage review.",
   "owner": {
     "name": "andyfever"
   },
   "plugins": [
     {
-      "name": "test-first-workflow",
+      "name": "lockstep",
       "source": "./",
-      "description": "Plan → acceptance test plan → isolated-unit TDD → coverage review, with human checkpoints."
+      "description": "Plan → acceptance test plan → locked acceptance tests with isolated-unit TDD → independent coverage review, with engineer checkpoints."
     }
   ]
 }

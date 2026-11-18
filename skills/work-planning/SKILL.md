@@ -18,7 +18,7 @@ Assume TDD. Then check whether this work is one of the exceptions:
 - Configuration only
 
 If it might be, ask the engineer. If they agree it is an exception, record that
-in `plan.md` and stop the test-first workflow for that part only.
+in `plan.md` and stop the Lockstep workflow for that part only.
 
 ## 2. Analyse the ticket
 

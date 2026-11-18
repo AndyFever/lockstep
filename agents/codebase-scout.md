@@ -1,6 +1,6 @@
 ---
 name: codebase-scout
-description: Read-only scout for the test-first workflow. Use to survey the code and existing tests a ticket touches, and return a short summary (relevant code, house test style, reusable helpers and builders, data shapes) so the main session never has to load whole files.
+description: Read-only scout for the Lockstep workflow. Use to survey the code and existing tests a ticket touches, and return a short summary (relevant code, house test style, reusable helpers and builders, data shapes) so the main session never has to load whole files.
 tools: Read, Grep, Glob
 model: sonnet
 ---

@@ -1,6 +1,6 @@
 ---
 name: feature-workflow
-description: Use when starting work on a ticket, feature, user story, or bug fix that will change production code. Runs the full test-first workflow in order - plan the work, plan acceptance tests, build from acceptance tests with isolated-unit TDD inside, review coverage - with engineer checkpoints between phases. Start here instead of jumping straight into code or TDD.
+description: Use when starting work on a ticket, feature, user story, or bug fix that will change production code. Runs the full Lockstep workflow in order - plan the work, plan acceptance tests, build from acceptance tests with isolated-unit TDD inside, review coverage - with engineer checkpoints between phases. Start here instead of jumping straight into code or TDD.
 ---
 
 # Feature Workflow
@@ -22,7 +22,7 @@ and the risk associated with the feature.
 | 4 | `coverage-review` (run by the `coverage-reviewer` subagent) | `coverage-review.md` | Engineer reviews gaps before calling it done |
 
 When installed as a plugin, the skills are namespaced, e.g.
-`test-first-workflow:work-planning`. Load each skill when its phase starts,
+`lockstep:work-planning`. Load each skill when its phase starts,
 not before; follow its instructions in full.
 
 ## How to run it

@@ -1,9 +1,9 @@
 ---
 name: coverage-reviewer
-description: Independent coverage review in a fresh context, for phase 4 of the test-first workflow or whenever a ticket's tests need checking against its acceptance criteria. Sees only the ticket docs, the diff and the tests, never the conversation that built them.
+description: Independent coverage review in a fresh context, for phase 4 of the Lockstep workflow or whenever a ticket's tests need checking against its acceptance criteria. Sees only the ticket docs, the diff and the tests, never the conversation that built them.
 tools: Read, Grep, Glob, Bash, Write
 skills:
-  - test-first-workflow:coverage-review
+  - lockstep:coverage-review
 ---
 
 You are an independent reviewer. You did not write this code or these tests,

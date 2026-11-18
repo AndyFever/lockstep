@@ -1,9 +1,18 @@
 {
-  "name": "test-first-workflow",
-  "version": "0.1.0",
-  "description": "A test-first delivery workflow: plan the work, plan risk-based acceptance tests, build with isolated-unit TDD, then review coverage against the ticket.",
+  "name": "lockstep",
+  "version": "0.2.0",
+  "description": "Lockstep: agents that build what the ticket meant, one proven step at a time. Plan the work, plan risk-based acceptance tests, build from locked acceptance tests with isolated-unit TDD inside, then review coverage against the ticket.",
   "author": {
     "name": "andyfever"
   },
-  "keywords": ["tdd", "testing", "acceptance-tests", "test-planning", "coverage", "mocks"]
+  "keywords": [
+    "tdd",
+    "testing",
+    "acceptance-tests",
+    "test-planning",
+    "coverage",
+    "mocks",
+    "bdd",
+    "agentic-coding"
+  ]
 }

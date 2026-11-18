@@ -1,4 +1,7 @@
-# test-first-workflow
+# Lockstep
+
+*Agents that build what the ticket meant, one proven step at a time.*
+
 
 A set of Claude Code skills for delivering a ticket with quality outcomes. Testing is never
 an isolated step: it starts in planning and finishes with a coverage check
@@ -57,18 +60,18 @@ Mockist testing has two known weaknesses, and the workflow covers both:
 
 ## Install
 
-From a private GitHub repo (needs git access to the repo):
+From GitHub:
 
 ```
-/plugin marketplace add <your-github-user>/test-first-workflow
-/plugin install test-first-workflow@test-first-workflow
+/plugin marketplace add AndyFever/lockstep
+/plugin install lockstep@lockstep
 ```
 
 Or for local development, from a clone:
 
 ```
-/plugin marketplace add /path/to/test-first-workflow
-/plugin install test-first-workflow@test-first-workflow
+/plugin marketplace add /path/to/lockstep
+/plugin install lockstep@lockstep
 ```
 
 ## Usage
